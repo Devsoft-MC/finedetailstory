@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.vercel/
+.env*
+!.env.example
+out/
+build/
+dist/
+*.log
+Fine Detail Story.zip
