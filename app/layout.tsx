@@ -87,6 +87,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         publisher: { "@id": `${siteUrl}/#business` },
       },
       {
+        "@type": "WebPage",
+        "@id": `${siteUrl}/#webpage`,
+        url: siteUrl,
+        name: "Fine Detail Story | Photography & Videography in Thrissur",
+        description: "Candid wedding, engagement and family photography and videography across Kerala.",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        about: { "@id": `${siteUrl}/#business` },
+        inLanguage: "en-IN",
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: [".lead", "#faq"],
+        },
+      },
+      {
         "@type": ["LocalBusiness", "ProfessionalService", "PhotographyBusiness"],
         "@id": `${siteUrl}/#business`,
         name: "Fine Detail Story",
@@ -96,6 +110,16 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         image: `${siteUrl}/images/hero-wedding-portrait.webp`,
         logo: `${siteUrl}/images/fine-detail-logo.png`,
         priceRange: "₹₹",
+        slogan: "Weddings, told softly.",
+        availableLanguage: ["English", "Malayalam"],
+        knowsAbout: [
+          "Wedding photography",
+          "Wedding videography",
+          "Engagement photography",
+          "Naming ceremony photography",
+          "Baby photography",
+          "Candid photography",
+        ],
         address: {
           "@type": "PostalAddress",
           streetAddress: "Menachery building, Palakkal Angadi Road, Pallikkulam",
@@ -117,11 +141,40 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           contactType: "customer service",
           areaServed: "IN",
         },
+        hasOfferCatalog: {
+          "@id": `${siteUrl}/#offer-catalog`,
+        },
         sameAs: [
           "https://www.instagram.com/finedetail_story",
           "https://www.threads.com/@finedetail_story",
           "https://www.facebook.com/707206169144385",
         ],
+      },
+      {
+        "@type": "OfferCatalog",
+        "@id": `${siteUrl}/#offer-catalog`,
+        name: "Fine Detail Story photography and videography packages",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            name: "Wedding Story",
+            description: "Complete wedding photography and videography package with a wedding album and highlights video.",
+            url: `${siteUrl}/packages`,
+            price: "44999",
+            priceCurrency: "INR",
+            seller: { "@id": `${siteUrl}/#business` },
+          },
+        ],
+      },
+      {
+        "@type": "Service",
+        "@id": `${siteUrl}/#photography-services`,
+        name: "Photography and videography services",
+        description: "Candid photography and videography for weddings, engagements, naming ceremonies, birthdays, baptisms, baby shoots and model shoots.",
+        provider: { "@id": `${siteUrl}/#business` },
+        areaServed: ["Thrissur", "Kerala"],
+        serviceType: ["Wedding photography", "Wedding videography", "Event photography", "Candid photography"],
+        url: siteUrl,
       },
     ],
   };

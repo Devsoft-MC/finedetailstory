@@ -1,5 +1,6 @@
 import SitePage from "./site-page";
 import type { Metadata } from "next";
+import { faqData } from "./faq-data";
 
 export const metadata: Metadata = {
   title: "Wedding Photographer in Thrissur",
@@ -8,5 +9,24 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <SitePage page="home" />;
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.finedetailstory.com/#faq",
+    mainEntity: faqData.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <SitePage page="home" />
+    </>
+  );
 }
