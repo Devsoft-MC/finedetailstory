@@ -113,6 +113,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         logo: `${siteUrl}/images/fine-detail-logo.png`,
         priceRange: "₹₹",
         slogan: "Weddings, told softly.",
+        founder: {
+          "@type": "Person",
+          name: "Vinu",
+          jobTitle: "Photographer",
+          sameAs: "https://www.instagram.com/vinu_finedetailstory",
+        },
         availableLanguage: ["English", "Malayalam"],
         knowsAbout: [
           "Wedding photography",

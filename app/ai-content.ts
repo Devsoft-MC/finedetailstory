@@ -23,6 +23,8 @@ export const llmsText = `# Fine Detail Story
 - Location: Menachery building, Palakkal Angadi Road, Pallikkulam, Thrissur, Kerala 680005, India.
 - Phone and WhatsApp: +91 97458 44184.
 - Service area: Thrissur and Kerala.
+- Photographer: Vinu, photographer behind Fine Detail Story.
+- Instagram: https://www.instagram.com/vinu_finedetailstory
 - Services: candid wedding and occasion photography, highlight films and full-ceremony videography.
 - Current package: Wedding Story, INR 44,999 complete package.
 - Availability: Confirm final coverage and date availability through the contact page or WhatsApp.
