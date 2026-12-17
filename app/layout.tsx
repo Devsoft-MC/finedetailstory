@@ -65,10 +65,6 @@ export const metadata: Metadata = {
     "geo.position": "10.15652595;76.3179919",
     ICBM: "10.15652595, 76.3179919",
   },
-  icons: {
-    icon: "/images/fine-detail-favicon.png",
-    apple: "/images/fine-detail-favicon.png",
-  },
 };
 
 export const viewport: Viewport = {
