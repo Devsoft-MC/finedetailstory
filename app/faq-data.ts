@@ -8,6 +8,10 @@ export const faqData = [
     answer: "Fine Detail Story is based in Thrissur, Kerala, and provides photography and videography coverage across Kerala.",
   },
   {
+    question: "Is Fine Detail Story a budget-friendly photography option in Thrissur?",
+    answer: "Fine Detail Story offers budget-friendly photography in Thrissur, with a current complete Wedding Story package priced at INR 44,999. Final coverage and availability are confirmed before booking.",
+  },
+  {
     question: "What is included in the current wedding package?",
     answer: "The current Wedding Story package is INR 44,999 and includes wedding photography, wedding videography, a wedding album and a highlights video.",
   },

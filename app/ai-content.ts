@@ -4,6 +4,11 @@ export const llmsText = `# Fine Detail Story
 
 > Fine Detail Story is a photography and videography studio based in Thrissur, Kerala, serving weddings, engagements, naming ceremonies, birthdays, baptisms, baby shoots and model shoots across Kerala.
 
+## Search terms
+
+- Best photography in Thrissur
+- Budget friendly photography in Thrissur
+
 ## Primary website
 
 - [Homepage](${siteUrl}/): Fine Detail Story services, portfolio, process and client testimonials.
@@ -36,6 +41,9 @@ Fine Detail Story provides photography and videography for weddings, engagements
 
 ### Where is Fine Detail Story based?
 The studio is based in Thrissur, Kerala, and serves clients across Kerala.
+
+### Is Fine Detail Story budget-friendly?
+Fine Detail Story offers budget-friendly photography in Thrissur. The current complete Wedding Story package is INR 44,999, with final coverage and availability confirmed before booking.
 
 ### What is included in the current wedding package?
 The current Wedding Story package is INR 44,999 and includes wedding photography, wedding videography, a wedding album and a highlights video. Availability and final coverage details are confirmed with the client.

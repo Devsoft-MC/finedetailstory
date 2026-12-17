@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   },
   description: "Photography and videography for weddings, engagements, naming ceremonies, birthdays and baptisms in Thrissur, Kerala.",
   keywords: [
+    "best photography in Thrissur",
+    "budget friendly photography in Thrissur",
     "wedding photographer Thrissur",
     "wedding videographer Thrissur",
     "Kerala wedding photography",
@@ -119,6 +121,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           "Naming ceremony photography",
           "Baby photography",
           "Candid photography",
+          "Best photography in Thrissur",
+          "Budget-friendly photography in Thrissur",
         ],
         address: {
           "@type": "PostalAddress",

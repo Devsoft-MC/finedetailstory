@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { faqData } from "./faq-data";
 
 export const metadata: Metadata = {
-  title: "Wedding Photographer in Thrissur",
-  description: "Fine Detail Story creates candid wedding photography and films in Thrissur and across Kerala.",
+  title: "Best & Budget-Friendly Photography in Thrissur",
+  description: "Looking for the best budget-friendly photography in Thrissur? Fine Detail Story offers candid wedding, engagement and family photography and films across Kerala.",
   alternates: { canonical: "/" },
 };
 
